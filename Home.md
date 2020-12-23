@@ -2,7 +2,7 @@
 Firmware and Instructions to rollback an SHS3321 to accept a Dangerous Things NexT implant as an NFC tag.
 
 Undertake at your own risk, this was tested on ~one (1)~ (two!!) shs3321 that previously would not accept my NexT tag
-(images and instructions comming)
+
 
 ## Requirements:
 1. PICKit 3/4 (Other Options TBD)
@@ -12,15 +12,15 @@ Undertake at your own risk, this was tested on ~one (1)~ (two!!) shs3321 that pr
 
 
 
-2. SHS3321 board GC41-00833A Rev.02 (You dont need to dissasemble it as far as I have below, but do remove all the batteries from the housing)
+2. SHS3321 board GC41-00833A Rev.02 (You don't need to disassemble it as far as I have below, but do remove all the batteries from the housing)
 3. [Molex PicoBlade 15134 Series Number Wire to Board Cable Assembly 1 Row, 5 Way any length](https://au.rs-online.com/web/p/wire-to-board-cable-assemblies/1250738/?relevancy-data=7365617263685F636173636164655F6F726465723D31267365617263685F696E746572666163655F6E616D653D4931384E525353746F636B4E756D626572267365617263685F6C616E67756167655F757365643D656E267365617263685F6D617463685F6D6F64653D6D61746368616C6C267365617263685F7061747465726E5F6D6174636865643D5E2828282872737C5253295B205D3F293F285C647B337D5B5C2D5C735D3F5C647B332C347D5B705061415D3F29297C283235285C647B387D7C5C647B317D5C2D5C647B377D29292924267365617263685F7061747465726E5F6F726465723D31267365617263685F73745F6E6F726D616C697365643D59267365617263685F726573706F6E73655F616374696F6E3D267365617263685F747970653D52535F53544F434B5F4E554D424552267365617263685F77696C645F63617264696E675F6D6F64653D4E4F4E45267365617263685F6B6579776F72643D31323530373338267365617263685F6B6579776F72645F6170703D31323530373338267365617263685F636F6E6669673D3026&searchHistory=%7B%22enabled%22%3Atrue%7D) 
-(You'll need to cut this in half and solder 0.1" headders to fit the PICKit3) 
-4. 0.1" headder pins or jumper cables
+(You'll need to cut this in half and solder 0.1" headers to fit the PICKit3) 
+4. 0.1" header pins or jumper cables
 5. Soldering Iron
 6. Small Heatshrink
 7. [MPLAB IPE v5.45](https://www.microchip.com/mplab/mplab-x-ide)
 
-![](https://github.com/pingu2211/SHS3321-NexT-Firmware/blob/main/All%20Componants%20Required.JPG?raw=true)
+![](https://github.com/pingu2211/SHS3321-NexT-Firmware/blob/main/Hardware-Photos/All%20Componants%20Required.JPG?raw=true)
 
 
 ## ICSP connector to PICkit3 Connections
@@ -36,8 +36,8 @@ match white arrow to white arrow
 | 5                  | 5                  |
 | 6                  | NOT CONNECTED      |
 
-![](https://github.com/pingu2211/SHS3321-NexT-Firmware/blob/main/Board%20Close%20Up%20Labeled%20Pins.png?raw=true)
-![](https://github.com//pingu2211/SHS3321-NexT-Firmware/blob/main/Pic%20Kit%20Connector%20Labeled.png?raw=true)
+![](https://github.com/pingu2211/SHS3321-NexT-Firmware/blob/main/Hardware-Photos/Board%20Close%20Up%20Labeled%20Pins.png?raw=true)
+![](https://github.com//pingu2211/SHS3321-NexT-Firmware/blob/main/Hardware-Photos/Pic%20Kit%20Connector%20Labeled.png?raw=true)
 ## MPLAB IPE Settings
 1. Enter advanced mode
     * Opperate -> Family: All Families
