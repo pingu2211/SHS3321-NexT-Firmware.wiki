@@ -4,6 +4,13 @@ Firmware and Instructions to rollback an SHS3321 to accept a Dangerous Things Ne
 Undertake at your own risk, this was tested on ~one (1)~ (two!!) shs3321 that previously would not accept my NexT tag
 
 
+## warning
+It has been brought to my attention that using a NeXT or any other 7 byte UUID card may over flow into the next ID location. 
+Until further testing can be performed it is reccomend to leave a space both before and after 7 byte credentials.
+
+(For example only use odd numbered ID locations)
+
+
 ## Requirements:
 1. PICKit 3/4 (Other Options TBD)
       * [PICKit 3 Ebay US](https://www.ebay.com.au/itm/PICKit3-Microchip-Programmer-w-USB-cable-wires-Pic-Kit-3/331941067077?epid=668289631&hash=item4d493ab945:g:XGMAAOSwnHZYcAgs)
